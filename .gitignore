@@ -1,0 +1,8 @@
+secrets.yaml
+kubeconfig
+talosconfig
+
+air-gapped-patch.yaml
+.sops.yaml
+talos/controlplane.yaml
+talos/worker.yaml

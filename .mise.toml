@@ -1,0 +1,20 @@
+[tools]
+k9s = "latest"
+sops = "latest"
+terraform = "latest"
+age = "latest"
+helm = "latest"
+jq = "latest"
+cilium-cli = "latest"
+talosctl = "latest"
+glow = "latest"
+yq = "latest"
+kubectl = "latest"
+gemini-cli = "latest"
+nova = "latest"
+kustomize = "latest"
+node = "latest"
+
+[env]
+TALOSCONFIG = "{{config_root}}/talos/talosconfig"
+KUBECONFIG = "{{config_root}}/talos/kubeconfig"

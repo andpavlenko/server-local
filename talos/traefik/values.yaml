@@ -1,0 +1,23 @@
+deployment:
+  kind: DaemonSet
+
+ingressRoute:
+  dashboard:
+    enabled: true
+
+# service:
+#   labels:
+#     color: blue
+#   spec:
+#     externalTrafficPolicy: Local
+
+ports:
+  traefik:
+    port: 9000
+    expose: true
+    protocol: TCP
+
+additionalArguments:
+  # - --serversTransport.insecureSkipVerify=true
+  - --api.insecure=true
+  - --api.dashboard=true

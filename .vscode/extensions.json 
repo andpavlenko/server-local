@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "PKief.material-icon-theme",
+    "EditorConfig.EditorConfig",
+    "pjmiravalle.terraform-advanced-syntax-highlighting",
+    "wayou.vscode-todo-highlight",
+    "ms-vscode.makefile-tools",
+    "hashicorp.terraform",
+    "ms-kubernetes-tools.vscode-kubernetes-tools",
+    "redhat.vscode-yaml",
+    "signageos.signageos-vscode-sops",
+    "bluebrown.yamlfmt"
+  ]
+}

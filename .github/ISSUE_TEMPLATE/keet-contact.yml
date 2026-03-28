@@ -1,0 +1,26 @@
+name: "💬 Contact via Keet"
+description: "Join our P2P room for instant decentralized communication."
+title: "[Contact]: "
+labels: ["question", "keet"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Get in touch via Keet
+        We prefer communicating via **Keet** - a truly peer-to-peer, serverless messenger built on Holepunch.
+
+        ### Scan to Join
+        ![Keet QR Code](https://raw.githubusercontent.com/andpavlenko/server-local/main/.github/assets/keet-qr.png)
+
+        ### Direct Link
+        [Click here to join the room](https://keet.io/invite/server-local)
+
+        ---
+        *Note: If you don't have Keet installed, download it at [keet.io](https://keet.io).*
+  - type: textarea
+    id: message
+    attributes:
+      label: "What would you like to discuss?"
+      placeholder: "Briefly describe your question before we move to Keet..."
+    validations:
+      required: true

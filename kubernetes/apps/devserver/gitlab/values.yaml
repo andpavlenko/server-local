@@ -1,0 +1,26 @@
+certmanager:
+  install: false
+
+# postgresql:
+#   install: false
+
+# redis:
+#   install: false
+
+prometheus:
+  install: false
+
+# nginx-ingress:
+#   enabled: false
+
+registry:
+ enabled: false
+
+gitlab-runner:
+  install: false
+
+global:
+  # Gitlab Community Edition
+  edition: ce
+  # minio:
+  #   enabled: false

@@ -1,0 +1,42 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: radarr
+  namespace: mediaserver
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: radarr
+  template:
+    metadata:
+      labels:
+        app: radarr
+    spec:
+      containers:
+      - name: radarr
+        image: lscr.io/linuxserver/radarr:latest
+        # env:
+        # - name: PUID
+        #   value: "911"
+        # - name: PGID
+        #   value: "911"
+        # - name: TZ
+        #   value: "Europe/Kyiv"
+        ports:
+        - containerPort: 7878
+        volumeMounts:
+        - name: storage
+          mountPath: /config
+          subPath: .config/radarr/config
+        - name: storage
+          mountPath: /srv/nfs/Downloads
+          subPath: Downloads
+        - name: storage
+          mountPath: /srv/nfs/Films
+          subPath: Films
+      volumes:
+      - name: storage
+        persistentVolumeClaim:
+          claimName: nfs-pvc

@@ -1,0 +1,11 @@
+machine:
+    network:
+        nameservers:
+            - 192.168.0.111
+            - 8.8.8.8
+cluster:
+    network:
+        cni:
+            name: none
+    proxy:
+        disabled: true

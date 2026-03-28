@@ -1,0 +1,10 @@
+{
+    "advanced": {
+        "bugCommand": {
+            "urlTemplate": "https://github.com/andpavlenko/server-local/issues/new?template=BUG-REPORT.yml&title={title}&info={info}"
+        }
+    },
+    "context": {
+        "fileName": "AGENTS.md"
+    }
+}

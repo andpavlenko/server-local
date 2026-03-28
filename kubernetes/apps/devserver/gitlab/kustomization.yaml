@@ -1,0 +1,13 @@
+---
+# yaml-language-server: $schema=https://json.schemastore.org/kustomization
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+# helmCharts:
+#   - name: gitlab
+#     repo: https://charts.gitlab.io/
+#     releaseName: gitlab
+#     namespace: devserver
+#     version: 7.0.0
+#     valuesFile: ./values.yaml
+#     includeCRDs: true
